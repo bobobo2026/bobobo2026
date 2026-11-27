@@ -20,14 +20,14 @@
 
 ---
 
-## Selected Commercial & Private Production Systems (2024 – 2026)
+## Selected Commercial & Private Production Systems (2024 – 2026 · Client Names Anonymized)
 
 *Most client production work is hosted in private organization repositories. Representative delivered systems:*
 
-- **Zenvara (UK EV Charger Platform)** — Consolidated legacy FastAPI into a single-binary **Go + SQLite** service; delivered OCPP remote charger control, constrained-device OTA firmware delivery fixes, **Flutter iOS/Android** BLE app (Sign in with Apple, TestFlight/Play Store), and **Next.js** UK storefront.
-- **MyCuppaMate (UK Smart Vending SaaS)** — **Go + SQLite** backend with **Stripe** sandbox-to-live billing cutover, hardware redemption state machine & reconciliation, **Expo / React Native Web H5** (UK GDPR compliant), and **Vue 3** admin portal with automated GitHub Actions deploys.
-- **AISite (Commercial Real Estate AI Search Agent)** — Standalone **Go AI Search service** integrated with a legacy Spring Boot platform (shared Redis JWT & SSE streaming); engineered deterministic `select_cards` tool-call grounding to eliminate LLM text-vs-UI card hallucinations.
-- **Shixiang BMS & Dengyu AIoT Platforms** — Production **Python / Go + MQTT (Mosquitto / Mochi)** hardware-cloud platforms, real-time **Vue 3** dashboards, BLE/OTA mini-apps, broker OOM/deadlock remediation, and a **C11** fail-safe BMS firmware simulation baseline.
+- **UK EV Charger Platform** — Consolidated legacy FastAPI into a single-binary **Go + SQLite** service; delivered OCPP remote charger control, constrained-device OTA firmware delivery fixes, **Flutter iOS/Android** BLE app (Sign in with Apple, TestFlight/Play Store), and **Next.js** UK storefront.
+- **UK Smart Vending SaaS** — **Go + SQLite** backend with **Stripe** sandbox-to-live billing cutover, hardware redemption state machine & reconciliation, **Expo / React Native Web H5** (UK GDPR compliant), and **Vue 3** admin portal with automated GitHub Actions deploys.
+- **Commercial Real Estate AI Search Agent** — Standalone **Go AI Search service** integrated with a legacy Spring Boot platform (shared Redis JWT & SSE streaming); engineered deterministic `select_cards` tool-call grounding to eliminate LLM text-vs-UI card hallucinations.
+- **Industrial Lithium BMS & Consumer AIoT Platforms** — Production **Python / Go + MQTT (Mosquitto / Mochi)** hardware-cloud platforms, real-time **Vue 3** dashboards, BLE/OTA mini-apps, broker OOM/deadlock remediation, and a **C11** fail-safe BMS firmware simulation baseline.
 - **Enterprise High-Scale Foundations** — Led CI/CD modernization across **30+ microservices** (**Argo + Kubernetes**, 3× release velocity) and **10× throughput refactoring (80 → 800 QPS)** at Focus Media (SZSE: 002027); redesigned e-commerce order & payment pipelines scaling to **~20,000 QPS**.
 
 ---
