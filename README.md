@@ -21,6 +21,18 @@
 
 ---
 
+## iOS Apps on the Global App Store
+
+*Privacy-first native iOS apps shipped across 174 global App Stores:*
+
+| App | Stack | What It Does | Links |
+| :--- | :--- | :--- | :--- |
+| **道友錄 / Daoyou** | Flutter · Native iOS · 100% Offline | Lunar birthday & solar-term calendar with Four Pillars (BaZi) & 12-Palace Ziwei Dou Shu — zero ads, zero data collected, 繁體/简体中文 | [App Store ↗](https://apps.apple.com/app/id6844408932) · [Site ↗](https://bobobo2026.github.io/daoyou-support-site/) |
+| **道可道 / DaoKeDao** | Flutter · Native iOS | Dark ink-and-gold daily I Ching reflection, classical *Daodejing* commentary reader & AI study assistant — free & ad-free | [App Store ↗](https://apps.apple.com/app/id6791975516) |
+| **SigBoost** | SwiftUI · On-Device Speech · iCloud | Voice-first daily debrief app separating high-leverage Signal from Noise & blind spots (EN / 中文) | [App Store ↗](https://apps.apple.com/app/id6792775385) · [Site ↗](https://bobobo2026.github.io/ripple-support-site/) |
+
+---
+
 ## Selected Commercial & Private Production Systems (2024 – 2026 · Client Names Anonymized)
 
 *Most client production work is hosted in private organization repositories. Representative delivered systems:*
