@@ -21,6 +21,14 @@
 
 ---
 
+## Free Interactive Engineering Calculators (Zero-Login · 100% Client-Side)
+
+- **[Enterprise Private Agent & RAG GPU / VRAM / TCO Estimator](https://space-bit.com/tools/rag-cost-estimator/?utm_source=github_profile&utm_medium=readme)** ([中文版](https://spacebit.cn/tools/rag-cost-estimator/?utm_source=github_profile&utm_medium=readme)) — Size production GPU count, concurrent 4K–32K KV-cache, BGE-M3 + VLM Table OCR memory (`+12 GB`), vector HNSW RAM, and monthly TCO across 7B–70B or hybrid API stacks.
+- **[60GHz mmWave Radar vs PIR / Camera Privacy & Mass-Production BOM Selector](https://space-bit.com/tools/mmwave-vs-vision-selector/?utm_source=github_profile&utm_medium=readme)** ([中文版](https://spacebit.cn/tools/mmwave-vs-vision-selector/?utm_source=github_profile&utm_medium=readme)) — Compare 1K / 10K / 100K+ unit BOMs, PC/ABS half-wave radome thickness (`λ/2`), and EVT/DVT/PVT + FCC Part 15.255 / CE RED / SRRC certification gates.
+- **[All Free Engineering Tools & 18-Point Hardware/OTA Self-Audit Hub](https://space-bit.com/tools/?utm_source=github_profile&utm_medium=readme)** ([中文工具中心](https://spacebit.cn/tools/?utm_source=github_profile&utm_medium=readme))
+
+---
+
 ## iOS Apps on the Global App Store
 
 *Privacy-first native iOS apps shipped across 174 global App Stores:*
